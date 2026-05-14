@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1003593669266",
+    "project_id": "surakshasetu-facfb",
+    "storage_bucket": "surakshasetu-facfb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1003593669266:android:11a9d12e0bf06addbb644b",
+        "android_client_info": {
+          "package_name": "com.example.surakshasetuapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4dG_8FthMRLDXSjxNkuFRRsr8H1HDbsU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

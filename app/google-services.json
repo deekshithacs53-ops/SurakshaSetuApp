@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "386862483973",
+    "project_id": "surakshasetu-edf8d",
+    "storage_bucket": "surakshasetu-edf8d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:386862483973:android:9ae34d1d0250d19e18aa6c",
+        "android_client_info": {
+          "package_name": "com.example.surakshasetuapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZnv0R1yetULtIasBEoe9jnnqOCXudRNQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
